@@ -30,4 +30,3 @@ Projects and coding exercises will be added as I progress.
 ## Learning Platform
 
 Scrimba Fullstack Developer Path
-
